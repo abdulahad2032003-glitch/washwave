@@ -1,0 +1,17 @@
+node_modules/
+.vite/
+# dist/ is intentionally NOT ignored — Render needs dist/sql-wasm.wasm
+# The build step on Render will overwrite dist/ anyway
+
+# SQLite database files — never commit; exposes demo data at rest
+data.db
+data.db-shm
+data.db-wal
+data.db-journal
+
+.env
+.env.*
+!.env.example
+
+*.log
+.DS_Store
